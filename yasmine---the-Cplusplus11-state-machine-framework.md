@@ -1,0 +1,6 @@
+yasmine is a C++11 state machine framework developed by Seadex.
+
+More information will be available here soon.
+
+Visit yasmine's offical web page for more details!
+
