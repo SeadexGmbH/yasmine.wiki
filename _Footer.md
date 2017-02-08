@@ -2,4 +2,4 @@
 
 [yasmine homepage](http://yasmine.seadex.de/yasmine.html)
 
-yasmine on [GitHub](https://github.com/SeadexGmbH/yasmine)
+yasmine - the C++ UML state machine framework on [GitHub](https://github.com/SeadexGmbH/yasmine)
