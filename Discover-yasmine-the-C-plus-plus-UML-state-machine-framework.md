@@ -1,6 +1,6 @@
-**Yasmine** is a C++ state machine framework developed by [Seadex GmbH](http://www.seadex.de/Seadex.html).
+**yasmine** is a C++ state machine framework developed by [Seadex GmbH](http://www.seadex.de/Seadex.html).
 
-**Yasmine** has a dedicated **[webpage](http://yasmine.seadex.de/yasmine.html)** which contains:
+**yasmine** has a dedicated **[webpage](http://yasmine.seadex.de/yasmine.html)** which contains:
 * [yasmine ecosystem](http://yasmine.seadex.de/The_yasmine_ecosystem.html): our vision to create a whole ecosystem around the core library yasmine
 * [Building yasmine](http://yasmine.seadex.de/Building_yasmine.html): instructions on how to build yasmine in your environment
 * [Integrating yasmine](http://yasmine.seadex.de/Integrating_yasmine.html): learn how to embed yasmine in your application
