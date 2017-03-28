@@ -8,5 +8,5 @@ We created her, because we often use state machines in the projects we work on. 
 
 yasmine adheres as closely as possible to the UML state machine semantics. Key features are hierarchical states, orthogonal regions, and the support of run-to-completion semantics. For detailed information read more about her features in the documentation. We are planning to create a whole ecosystem around the core library, that makes creating and maintaining state machine easier and more comfortable.
 
-[Discover](https://github.com/SeadexGmbH/yasmine/wiki/Discover-yasmine---the-C---UML-state-machine-framework) yasmine from wiki or visit [yasmine's offical web page](http://yasmine.seadex.de/yasmine.html) for more details!
+[Discover](https://github.com/SeadexGmbH/yasmine/wiki/Discover-yasmine---the-C---UML-state-machine-framework) yasmine starting in the wiki or visit [yasmine's offical web page](http://yasmine.seadex.de/yasmine.html) for more details!
 
